@@ -1,0 +1,3 @@
+tcp src=192.168.1.10 dst=10.0.0.5 dport=22
+tcp src=10.1.1.5 dst=8.8.8.8 dport=443
+tcp src=172.16.0.5 dst=10.0.0.1 dport=80
